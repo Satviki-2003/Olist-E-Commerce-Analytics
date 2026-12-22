@@ -48,4 +48,4 @@ Row counts after loading matched the source files for the nine tables below.
 | stg_products | 32,951 |
 | stg_sellers | 3,095 |
 | stg_geolocation | 1,000,163 |
-| stg_product_category_name_translation | 71 |
+| stg_category_translation | 71 |
