@@ -11,7 +11,7 @@ SELECT SUM(product_category_name = '')          AS no_category,
        SUM(product_height_cm = '')              AS no_height,
        SUM(product_width_cm = '')               AS no_width
 FROM stg_products;
--- no category,no name len,nodescription len,no photos: 610
+-- no category,no name length, no description length, no photos: 610
 -- no dims: 2
 
 # Checking reasons for no product_category_name : They have no category,no name length,no description length and no photos qty
