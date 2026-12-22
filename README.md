@@ -62,7 +62,7 @@ MySQL, Python (pandas, SQLAlchemy) for loading, Tableau Public, Git/GitHub.
 2. Create a MySQL database and a user with privileges on it.
 3. Run `python/load_raw_data.py` with your own connection settings and file path.
 4. Run the cleaning scripts in `sql/` in numbered order, then the foreign key script.
-5. Run `sql/20_analysis_queries.sql` and export the results for Tableau.
+5. Run `sql/12_analysis_queries.sql` and export the results for Tableau.
 
 ## Limitations
 
