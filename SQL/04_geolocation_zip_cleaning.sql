@@ -1,6 +1,6 @@
 DROP TABLE IF EXISTS geo_work;
 
-# Creating a new table with index
+# Creating a new table with an index
 CREATE TABLE geo_work (
   zip VARCHAR(5) NOT NULL,
   lat DECIMAL(10,6) NOT NULL,
