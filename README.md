@@ -2,10 +2,10 @@
 
 End-to-end analysis of a Brazilian online marketplace: raw CSVs to a cleaned relational model in MySQL, business analysis in SQL, and two Tableau Public dashboards.
 
-**[View the live dashboard](PASTE_TABLEAU_PUBLIC_LINK_HERE)**
+**[View the live dashboard](https://public.tableau.com/app/profile/satviki.chaudhari/viz/OlistDashboard_17978450654670/Salesoverview)**
 
-![Sales overview](dashboard/sales_overview.png)
-![Delivery and customer experience](dashboard/delivery_customer_experience.png)
+![Sales overview](Dashboard/Sales_overview.png)
+![Delivery and customer experience](Dashboard/Delivery_customer_experience.png)
 
 ## Key findings
 
@@ -34,7 +34,7 @@ MySQL, Python (pandas, SQLAlchemy) for loading, Tableau Public, Git/GitHub.
 
 `CSV files → staging tables (all text) → clean tables (typed, keyed) → analysis queries → Tableau`
 
-![Schema diagram](dashboard/schema_diagram.png)
+![Schema diagram](Dashboard/schema_diagram.png)
 
 ## Data cleaning highlights
 
